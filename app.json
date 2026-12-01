@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Akıllı Kampüs",
+    "slug": "akilli-kampus-v2",
+    "version": "1.0.0",
+    "scheme": "akillikampus",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Sorun fotoğrafı çekmek için kameraya erişim gereklidir.",
+        "NSLocationWhenInUseUsageDescription": "Bildirime konum eklemek için konum erişimi gereklidir.",
+        "NSPhotoLibraryUsageDescription": "Galeriden sorun fotoğrafı seçmek için erişim gereklidir."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#EEF2FF",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "VIBRATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Bildirime fotoğraf eklemek için galeriye erişim gereklidir.",
+          "cameraPermission": "Sorun fotoğrafı çekmek için kameraya erişim gereklidir."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Bildirime konum eklemek için konum erişimi gereklidir."
+        }
+      ]
+    ]
+  }
+}
